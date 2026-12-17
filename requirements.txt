@@ -1,0 +1,10 @@
+faster-whisper
+av<19
+sounddevice
+opencv-python
+mediapipe
+pillow
+numpy
+numba
+matplotlib
+pytest
